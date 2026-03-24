@@ -1,0 +1,11 @@
+{
+  "type": "logistic_regression",
+  "features": 468,
+  "intercept": 0.3720478652767664,
+  "training_accuracy": 0.9743589743589743,
+  "testing_accuracy": 0.75,
+  "precision": 0.6428571428571429,
+  "recall": 1.0,
+  "f1_score": 0.782608695652174,
+  "threshold": 0.5
+}

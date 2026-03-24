@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-03-24T14:11:06.945395",
+  "total_packets": 3,
+  "results": [
+    {
+      "packet": "Buffer overflow attack",
+      "classification": "R2L",
+      "confidence": 84.16,
+      "probabilities": {
+        "DoS": 5.02,
+        "Normal": 3.23,
+        "Probe": 3.37,
+        "R2L": 84.16,
+        "U2R": 4.22
+      }
+    },
+    {
+      "packet": "DNS query google.com",
+      "classification": "Normal",
+      "confidence": 84.96,
+      "probabilities": {
+        "DoS": 4.0,
+        "Normal": 84.96,
+        "Probe": 3.74,
+        "R2L": 3.71,
+        "U2R": 3.59
+      }
+    },
+    {
+      "packet": "cmd.exe whoami",
+      "classification": "Probe",
+      "confidence": 22.4,
+      "probabilities": {
+        "DoS": 13.73,
+        "Normal": 20.71,
+        "Probe": 22.4,
+        "R2L": 22.25,
+        "U2R": 20.92
+      }
+    }
+  ]
+}

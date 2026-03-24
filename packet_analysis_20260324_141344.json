@@ -1,0 +1,78 @@
+{
+  "timestamp": "2026-03-24T14:13:44.114163",
+  "total_packets": 6,
+  "results": [
+    {
+      "packet": "GET /index.html HTTP/1.1",
+      "classification": "Normal",
+      "confidence": 66.78,
+      "probabilities": {
+        "DoS": 16.98,
+        "Normal": 66.78,
+        "Probe": 5.5,
+        "R2L": 5.46,
+        "U2R": 5.29
+      }
+    },
+    {
+      "packet": "SELECT * FROM users WHERE id=1",
+      "classification": "Normal",
+      "confidence": 44.78,
+      "probabilities": {
+        "DoS": 9.72,
+        "Normal": 44.78,
+        "Probe": 15.5,
+        "R2L": 15.4,
+        "U2R": 14.6
+      }
+    },
+    {
+      "packet": "NMAP -sS 192.168.1.0/24",
+      "classification": "Normal",
+      "confidence": 38.54,
+      "probabilities": {
+        "DoS": 36.94,
+        "Normal": 38.54,
+        "Probe": 13.4,
+        "R2L": 5.4,
+        "U2R": 5.73
+      }
+    },
+    {
+      "packet": "SYN flood 192.168.1.5:80",
+      "classification": "DoS",
+      "confidence": 90.88,
+      "probabilities": {
+        "DoS": 90.88,
+        "Normal": 4.16,
+        "Probe": 2.09,
+        "R2L": 1.41,
+        "U2R": 1.46
+      }
+    },
+    {
+      "packet": "telnet admin password123",
+      "classification": "R2L",
+      "confidence": 87.86,
+      "probabilities": {
+        "DoS": 2.45,
+        "Normal": 3.15,
+        "Probe": 3.34,
+        "R2L": 87.86,
+        "U2R": 3.2
+      }
+    },
+    {
+      "packet": "sudo privilege escalation exploit",
+      "classification": "U2R",
+      "confidence": 87.98,
+      "probabilities": {
+        "DoS": 2.27,
+        "Normal": 2.92,
+        "Probe": 3.06,
+        "R2L": 3.76,
+        "U2R": 87.98
+      }
+    }
+  ]
+}

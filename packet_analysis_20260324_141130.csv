@@ -1,0 +1,4 @@
+packet,classification,confidence,DoS,Normal,Probe,R2L,U2R
+SQL injection admin'--,R2L,87.72,2.47,3.18,3.38,87.72,3.24
+UDP flood,DoS,67.7,67.7,7.78,8.07,8.45,8.0
+Legitimate SSH,Normal,39.48,7.12,39.48,13.49,27.2,12.71

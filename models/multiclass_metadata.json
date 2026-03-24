@@ -1,0 +1,32 @@
+{
+  "type": "logistic_regression_multiclass",
+  "attack_types": [
+    "DoS",
+    "Normal",
+    "Probe",
+    "R2L",
+    "U2R"
+  ],
+  "features_count": 205,
+  "training_samples": 800,
+  "testing_samples": 200,
+  "training_accuracy": 1.0,
+  "testing_accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "classes": [
+    "DoS",
+    "Normal",
+    "Probe",
+    "R2L",
+    "U2R"
+  ],
+  "intercepts": [
+    -0.36065269932046995,
+    0.050002356416679314,
+    0.12867476008732667,
+    0.12177122305464179,
+    0.06020435976181705
+  ]
+}

@@ -1,0 +1,1001 @@
+packet_data,attack_type
+Masscan port enumeration,Probe
+RCE command injection,R2L
+telnet admin password123,R2L
+telnet admin password123,R2L
+Masscan port enumeration,Probe
+LDAP injection,R2L
+Exploit CVE-2021-12345,R2L
+Host discovery ping sweep,Probe
+Capability escalation,U2R
+SSH login 192.168.1.1,Normal
+UAC bypass technique,U2R
+SSH login 192.168.1.1,Normal
+Exploit CVE-2021-12345,R2L
+DLL hijacking escalation,U2R
+Driver exploit loading,U2R
+Capability escalation,U2R
+SYN flood 192.168.1.5,DoS
+DLL hijacking escalation,U2R
+FTP anonymous login,R2L
+LAND attack,DoS
+Traceroute mapping,Probe
+TCP SYN 192.168.1.1:22,Normal
+UDP flood 192.168.1.5:53,DoS
+Banner grabbing,Probe
+SYN flood 192.168.1.5,DoS
+ACK flood 192.168.1.5,DoS
+POST /api/users HTTP/1.1,Normal
+Process hollowing rootkit,U2R
+Kernel exploit shellcode,U2R
+Syscall hooking attack,U2R
+DNS amplification,DoS
+SSL/TLS handshake,Normal
+FTP anonymous login,R2L
+Traceroute mapping,Probe
+SYN flood 192.168.1.5,DoS
+FTP data transfer,Normal
+RCE command injection,R2L
+Service enumeration,Probe
+UAC bypass technique,U2R
+SSL/TLS handshake,Normal
+Smurf attack,DoS
+SSH login 192.168.1.1,Normal
+ICMP flood 192.168.1.5,DoS
+Token impersonation attack,U2R
+LAND attack,DoS
+NTP reflection attack,DoS
+Token impersonation attack,U2R
+FTP anonymous login,R2L
+Traceroute mapping,Probe
+Syscall hooking attack,U2R
+NMAP syn scan,Probe
+Capability escalation,U2R
+UDP flood 192.168.1.5:53,DoS
+Network reconnaissance,Probe
+HTTPS connection 192.168.1.1:443,Normal
+GET / HTTP/1.1,Normal
+RCE command injection,R2L
+GET / HTTP/1.1,Normal
+UDP flood 192.168.1.5:53,DoS
+sudo exploit privilege escalation,U2R
+DNS amplification,DoS
+TCP SYN 192.168.1.1:22,Normal
+Port scan 1-65535,Probe
+LAND attack,DoS
+SQL injection admin' OR '1'='1,R2L
+SSH brute force admin:pass,R2L
+SSH brute force admin:pass,R2L
+Process hollowing rootkit,U2R
+GET / HTTP/1.1,Normal
+Host discovery ping sweep,Probe
+SMTP connection port 25,Normal
+Host discovery ping sweep,Probe
+NMAP syn scan,Probe
+FTP anonymous login,R2L
+ICMP flood 192.168.1.5,DoS
+LAND attack,DoS
+SSH brute force admin:pass,R2L
+SSL/TLS handshake,Normal
+Traceroute mapping,Probe
+NTP reflection attack,DoS
+XXE XML external entity,R2L
+SSH login 192.168.1.1,Normal
+ACK flood 192.168.1.5,DoS
+SMTP connection port 25,Normal
+Smurf attack,DoS
+Network reconnaissance,Probe
+Driver exploit loading,U2R
+SQL injection admin' OR '1'='1,R2L
+rlogin -l root,R2L
+NTP reflection attack,DoS
+ICMP flood 192.168.1.5,DoS
+Masscan port enumeration,Probe
+Port scan 1-65535,Probe
+Smurf attack,DoS
+RCE command injection,R2L
+Vulnerability scan,Probe
+SQL injection admin' OR '1'='1,R2L
+FTP data transfer,Normal
+HTTPS connection 192.168.1.1:443,Normal
+Process hollowing rootkit,U2R
+Exploit CVE-2021-12345,R2L
+UDP flood 192.168.1.5:53,DoS
+Process hollowing rootkit,U2R
+DNS amplification,DoS
+Buffer overflow attack,R2L
+SQL injection admin' OR '1'='1,R2L
+Service enumeration,Probe
+Capability escalation,U2R
+FTP data transfer,Normal
+Syscall hooking attack,U2R
+Network reconnaissance,Probe
+DLL hijacking escalation,U2R
+Registry modification exploit,U2R
+Process hollowing rootkit,U2R
+SSH login 192.168.1.1,Normal
+Port scan 1-65535,Probe
+TCP SYN 192.168.1.1:22,Normal
+Driver exploit loading,U2R
+Service enumeration,Probe
+Slowloris attack,DoS
+Kernel exploit shellcode,U2R
+OS fingerprinting,Probe
+rlogin -l root,R2L
+SYN flood 192.168.1.5,DoS
+NTP reflection attack,DoS
+Traceroute mapping,Probe
+Host discovery ping sweep,Probe
+OS fingerprinting,Probe
+Syscall hooking attack,U2R
+sudo exploit privilege escalation,U2R
+Traceroute mapping,Probe
+Capability escalation,U2R
+ACK flood 192.168.1.5,DoS
+Registry modification exploit,U2R
+Traceroute mapping,Probe
+UDP packet port 53,Normal
+GET / HTTP/1.1,Normal
+ACK flood 192.168.1.5,DoS
+UDP packet port 53,Normal
+DNS query google.com,Normal
+TCP SYN 192.168.1.1:22,Normal
+NTP reflection attack,DoS
+FTP anonymous login,R2L
+UDP flood 192.168.1.5:53,DoS
+DLL hijacking escalation,U2R
+Token impersonation attack,U2R
+sudo exploit privilege escalation,U2R
+Slowloris attack,DoS
+Kernel exploit shellcode,U2R
+UDP flood 192.168.1.5:53,DoS
+rlogin -l root,R2L
+FTP data transfer,Normal
+Syscall hooking attack,U2R
+Traceroute mapping,Probe
+UAC bypass technique,U2R
+Port scan 1-65535,Probe
+LAND attack,DoS
+RCE command injection,R2L
+GET / HTTP/1.1,Normal
+Token impersonation attack,U2R
+OS fingerprinting,Probe
+RCE command injection,R2L
+XXE XML external entity,R2L
+telnet admin password123,R2L
+Registry modification exploit,U2R
+LDAP injection,R2L
+Smurf attack,DoS
+XXE XML external entity,R2L
+Slowloris attack,DoS
+SYN flood 192.168.1.5,DoS
+UDP flood 192.168.1.5:53,DoS
+Traceroute mapping,Probe
+GET / HTTP/1.1,Normal
+Capability escalation,U2R
+Vulnerability scan,Probe
+HTTP flood GET /,DoS
+Slowloris attack,DoS
+LAND attack,DoS
+Kernel exploit shellcode,U2R
+RCE command injection,R2L
+Service enumeration,Probe
+telnet admin password123,R2L
+NTP reflection attack,DoS
+Vulnerability scan,Probe
+Registry modification exploit,U2R
+SMTP connection port 25,Normal
+ACK flood 192.168.1.5,DoS
+ACK flood 192.168.1.5,DoS
+Kernel exploit shellcode,U2R
+XXE XML external entity,R2L
+Driver exploit loading,U2R
+Capability escalation,U2R
+Exploit CVE-2021-12345,R2L
+SSL/TLS handshake,Normal
+HTTP flood GET /,DoS
+Network reconnaissance,Probe
+ICMP flood 192.168.1.5,DoS
+Smurf attack,DoS
+rlogin -l root,R2L
+FTP data transfer,Normal
+SSL/TLS handshake,Normal
+OS fingerprinting,Probe
+Buffer overflow attack,R2L
+Banner grabbing,Probe
+Process hollowing rootkit,U2R
+Vulnerability scan,Probe
+UDP packet port 53,Normal
+Driver exploit loading,U2R
+OS fingerprinting,Probe
+Token impersonation attack,U2R
+UDP packet port 53,Normal
+POST /api/users HTTP/1.1,Normal
+Registry modification exploit,U2R
+Syscall hooking attack,U2R
+Buffer overflow attack,R2L
+UDP flood 192.168.1.5:53,DoS
+SQL injection admin' OR '1'='1,R2L
+LAND attack,DoS
+Syscall hooking attack,U2R
+LDAP injection,R2L
+ACK flood 192.168.1.5,DoS
+SQL injection admin' OR '1'='1,R2L
+Registry modification exploit,U2R
+SSL/TLS handshake,Normal
+Process hollowing rootkit,U2R
+DNS query google.com,Normal
+Service enumeration,Probe
+SYN flood 192.168.1.5,DoS
+Token impersonation attack,U2R
+Vulnerability scan,Probe
+Slowloris attack,DoS
+Token impersonation attack,U2R
+Masscan port enumeration,Probe
+OS fingerprinting,Probe
+HTTPS connection 192.168.1.1:443,Normal
+POST /api/users HTTP/1.1,Normal
+UDP flood 192.168.1.5:53,DoS
+DLL hijacking escalation,U2R
+DNS query google.com,Normal
+HTTP flood GET /,DoS
+HTTPS connection 192.168.1.1:443,Normal
+Slowloris attack,DoS
+Service enumeration,Probe
+XXE XML external entity,R2L
+DNS amplification,DoS
+SSL/TLS handshake,Normal
+NMAP syn scan,Probe
+SMTP connection port 25,Normal
+TCP SYN 192.168.1.1:22,Normal
+DNS amplification,DoS
+DNS query google.com,Normal
+UAC bypass technique,U2R
+XXE XML external entity,R2L
+Token impersonation attack,U2R
+Smurf attack,DoS
+HTTP flood GET /,DoS
+Traceroute mapping,Probe
+Process hollowing rootkit,U2R
+Kernel exploit shellcode,U2R
+UDP packet port 53,Normal
+FTP anonymous login,R2L
+OS fingerprinting,Probe
+SMTP connection port 25,Normal
+DNS amplification,DoS
+NTP reflection attack,DoS
+Driver exploit loading,U2R
+LDAP injection,R2L
+SYN flood 192.168.1.5,DoS
+FTP anonymous login,R2L
+UDP flood 192.168.1.5:53,DoS
+NMAP syn scan,Probe
+FTP data transfer,Normal
+sudo exploit privilege escalation,U2R
+SYN flood 192.168.1.5,DoS
+Host discovery ping sweep,Probe
+SSL/TLS handshake,Normal
+SSH login 192.168.1.1,Normal
+rlogin -l root,R2L
+POST /api/users HTTP/1.1,Normal
+rlogin -l root,R2L
+Banner grabbing,Probe
+RCE command injection,R2L
+LAND attack,DoS
+SYN flood 192.168.1.5,DoS
+UDP flood 192.168.1.5:53,DoS
+RCE command injection,R2L
+LAND attack,DoS
+Traceroute mapping,Probe
+NTP reflection attack,DoS
+sudo exploit privilege escalation,U2R
+Process hollowing rootkit,U2R
+Exploit CVE-2021-12345,R2L
+Masscan port enumeration,Probe
+Service enumeration,Probe
+ICMP flood 192.168.1.5,DoS
+Network reconnaissance,Probe
+Registry modification exploit,U2R
+Network reconnaissance,Probe
+SMTP connection port 25,Normal
+UDP packet port 53,Normal
+Masscan port enumeration,Probe
+NMAP syn scan,Probe
+Port scan 1-65535,Probe
+Port scan 1-65535,Probe
+LDAP injection,R2L
+Capability escalation,U2R
+Slowloris attack,DoS
+Vulnerability scan,Probe
+Token impersonation attack,U2R
+Banner grabbing,Probe
+Service enumeration,Probe
+NMAP syn scan,Probe
+Masscan port enumeration,Probe
+RCE command injection,R2L
+Network reconnaissance,Probe
+Host discovery ping sweep,Probe
+Smurf attack,DoS
+ICMP flood 192.168.1.5,DoS
+LDAP injection,R2L
+ICMP flood 192.168.1.5,DoS
+SSL/TLS handshake,Normal
+FTP data transfer,Normal
+ICMP flood 192.168.1.5,DoS
+LDAP injection,R2L
+RCE command injection,R2L
+Vulnerability scan,Probe
+ICMP flood 192.168.1.5,DoS
+OS fingerprinting,Probe
+FTP anonymous login,R2L
+HTTPS connection 192.168.1.1:443,Normal
+rlogin -l root,R2L
+UDP flood 192.168.1.5:53,DoS
+SSH brute force admin:pass,R2L
+XXE XML external entity,R2L
+GET / HTTP/1.1,Normal
+DNS amplification,DoS
+Exploit CVE-2021-12345,R2L
+Banner grabbing,Probe
+Kernel exploit shellcode,U2R
+Port scan 1-65535,Probe
+Banner grabbing,Probe
+Service enumeration,Probe
+DNS query google.com,Normal
+UDP packet port 53,Normal
+Slowloris attack,DoS
+NMAP syn scan,Probe
+Port scan 1-65535,Probe
+DLL hijacking escalation,U2R
+GET / HTTP/1.1,Normal
+Capability escalation,U2R
+POST /api/users HTTP/1.1,Normal
+Slowloris attack,DoS
+Registry modification exploit,U2R
+SSL/TLS handshake,Normal
+UDP flood 192.168.1.5:53,DoS
+POST /api/users HTTP/1.1,Normal
+SYN flood 192.168.1.5,DoS
+Service enumeration,Probe
+DNS amplification,DoS
+TCP SYN 192.168.1.1:22,Normal
+Host discovery ping sweep,Probe
+NMAP syn scan,Probe
+UDP packet port 53,Normal
+NMAP syn scan,Probe
+TCP SYN 192.168.1.1:22,Normal
+FTP data transfer,Normal
+rlogin -l root,R2L
+HTTPS connection 192.168.1.1:443,Normal
+Smurf attack,DoS
+Kernel exploit shellcode,U2R
+SSL/TLS handshake,Normal
+Buffer overflow attack,R2L
+GET / HTTP/1.1,Normal
+HTTPS connection 192.168.1.1:443,Normal
+SSH login 192.168.1.1,Normal
+Buffer overflow attack,R2L
+Network reconnaissance,Probe
+HTTPS connection 192.168.1.1:443,Normal
+sudo exploit privilege escalation,U2R
+DLL hijacking escalation,U2R
+Smurf attack,DoS
+UDP packet port 53,Normal
+SSH brute force admin:pass,R2L
+Slowloris attack,DoS
+SYN flood 192.168.1.5,DoS
+DLL hijacking escalation,U2R
+NMAP syn scan,Probe
+DNS query google.com,Normal
+sudo exploit privilege escalation,U2R
+SQL injection admin' OR '1'='1,R2L
+UDP packet port 53,Normal
+POST /api/users HTTP/1.1,Normal
+Exploit CVE-2021-12345,R2L
+FTP data transfer,Normal
+Network reconnaissance,Probe
+SSH login 192.168.1.1,Normal
+OS fingerprinting,Probe
+Port scan 1-65535,Probe
+RCE command injection,R2L
+Syscall hooking attack,U2R
+TCP SYN 192.168.1.1:22,Normal
+Banner grabbing,Probe
+Traceroute mapping,Probe
+Masscan port enumeration,Probe
+LDAP injection,R2L
+SQL injection admin' OR '1'='1,R2L
+Process hollowing rootkit,U2R
+Smurf attack,DoS
+POST /api/users HTTP/1.1,Normal
+Banner grabbing,Probe
+Vulnerability scan,Probe
+sudo exploit privilege escalation,U2R
+FTP anonymous login,R2L
+Slowloris attack,DoS
+Syscall hooking attack,U2R
+telnet admin password123,R2L
+SSH brute force admin:pass,R2L
+Kernel exploit shellcode,U2R
+Network reconnaissance,Probe
+Banner grabbing,Probe
+FTP data transfer,Normal
+Buffer overflow attack,R2L
+Host discovery ping sweep,Probe
+Network reconnaissance,Probe
+Host discovery ping sweep,Probe
+NTP reflection attack,DoS
+HTTPS connection 192.168.1.1:443,Normal
+POST /api/users HTTP/1.1,Normal
+LDAP injection,R2L
+ICMP flood 192.168.1.5,DoS
+ACK flood 192.168.1.5,DoS
+SYN flood 192.168.1.5,DoS
+Slowloris attack,DoS
+Vulnerability scan,Probe
+Smurf attack,DoS
+DNS query google.com,Normal
+DNS query google.com,Normal
+Smurf attack,DoS
+UAC bypass technique,U2R
+Buffer overflow attack,R2L
+HTTP flood GET /,DoS
+Port scan 1-65535,Probe
+sudo exploit privilege escalation,U2R
+rlogin -l root,R2L
+OS fingerprinting,Probe
+Port scan 1-65535,Probe
+rlogin -l root,R2L
+SSH login 192.168.1.1,Normal
+Buffer overflow attack,R2L
+rlogin -l root,R2L
+OS fingerprinting,Probe
+DLL hijacking escalation,U2R
+HTTP flood GET /,DoS
+HTTPS connection 192.168.1.1:443,Normal
+Smurf attack,DoS
+SQL injection admin' OR '1'='1,R2L
+Registry modification exploit,U2R
+XXE XML external entity,R2L
+ACK flood 192.168.1.5,DoS
+Port scan 1-65535,Probe
+TCP SYN 192.168.1.1:22,Normal
+HTTPS connection 192.168.1.1:443,Normal
+Network reconnaissance,Probe
+UAC bypass technique,U2R
+SYN flood 192.168.1.5,DoS
+TCP SYN 192.168.1.1:22,Normal
+TCP SYN 192.168.1.1:22,Normal
+Banner grabbing,Probe
+OS fingerprinting,Probe
+Banner grabbing,Probe
+Traceroute mapping,Probe
+DNS query google.com,Normal
+sudo exploit privilege escalation,U2R
+SSL/TLS handshake,Normal
+DNS amplification,DoS
+Driver exploit loading,U2R
+UAC bypass technique,U2R
+DLL hijacking escalation,U2R
+Buffer overflow attack,R2L
+Host discovery ping sweep,Probe
+FTP anonymous login,R2L
+TCP SYN 192.168.1.1:22,Normal
+POST /api/users HTTP/1.1,Normal
+DNS amplification,DoS
+Host discovery ping sweep,Probe
+HTTPS connection 192.168.1.1:443,Normal
+DNS query google.com,Normal
+LAND attack,DoS
+SMTP connection port 25,Normal
+Banner grabbing,Probe
+Process hollowing rootkit,U2R
+Banner grabbing,Probe
+Exploit CVE-2021-12345,R2L
+GET / HTTP/1.1,Normal
+Vulnerability scan,Probe
+FTP data transfer,Normal
+Service enumeration,Probe
+Vulnerability scan,Probe
+sudo exploit privilege escalation,U2R
+Kernel exploit shellcode,U2R
+telnet admin password123,R2L
+SMTP connection port 25,Normal
+ACK flood 192.168.1.5,DoS
+UAC bypass technique,U2R
+rlogin -l root,R2L
+sudo exploit privilege escalation,U2R
+SQL injection admin' OR '1'='1,R2L
+HTTP flood GET /,DoS
+Process hollowing rootkit,U2R
+FTP anonymous login,R2L
+NTP reflection attack,DoS
+Network reconnaissance,Probe
+ACK flood 192.168.1.5,DoS
+UDP packet port 53,Normal
+Slowloris attack,DoS
+LDAP injection,R2L
+ICMP flood 192.168.1.5,DoS
+SSL/TLS handshake,Normal
+DLL hijacking escalation,U2R
+DNS query google.com,Normal
+DNS amplification,DoS
+Exploit CVE-2021-12345,R2L
+UAC bypass technique,U2R
+SYN flood 192.168.1.5,DoS
+Masscan port enumeration,Probe
+Masscan port enumeration,Probe
+DLL hijacking escalation,U2R
+HTTP flood GET /,DoS
+telnet admin password123,R2L
+HTTPS connection 192.168.1.1:443,Normal
+Network reconnaissance,Probe
+FTP data transfer,Normal
+SSH brute force admin:pass,R2L
+Slowloris attack,DoS
+Token impersonation attack,U2R
+Service enumeration,Probe
+HTTPS connection 192.168.1.1:443,Normal
+UDP packet port 53,Normal
+telnet admin password123,R2L
+Vulnerability scan,Probe
+FTP data transfer,Normal
+UDP flood 192.168.1.5:53,DoS
+DNS amplification,DoS
+Banner grabbing,Probe
+SMTP connection port 25,Normal
+DLL hijacking escalation,U2R
+Port scan 1-65535,Probe
+Registry modification exploit,U2R
+Masscan port enumeration,Probe
+SSH login 192.168.1.1,Normal
+SSH login 192.168.1.1,Normal
+Host discovery ping sweep,Probe
+rlogin -l root,R2L
+SMTP connection port 25,Normal
+DLL hijacking escalation,U2R
+Kernel exploit shellcode,U2R
+LAND attack,DoS
+Smurf attack,DoS
+SSH login 192.168.1.1,Normal
+LAND attack,DoS
+UDP packet port 53,Normal
+Capability escalation,U2R
+Token impersonation attack,U2R
+Exploit CVE-2021-12345,R2L
+HTTP flood GET /,DoS
+Host discovery ping sweep,Probe
+Buffer overflow attack,R2L
+Slowloris attack,DoS
+UDP flood 192.168.1.5:53,DoS
+Process hollowing rootkit,U2R
+SSL/TLS handshake,Normal
+TCP SYN 192.168.1.1:22,Normal
+Exploit CVE-2021-12345,R2L
+GET / HTTP/1.1,Normal
+HTTP flood GET /,DoS
+Syscall hooking attack,U2R
+DNS query google.com,Normal
+NMAP syn scan,Probe
+LAND attack,DoS
+Buffer overflow attack,R2L
+SYN flood 192.168.1.5,DoS
+SSL/TLS handshake,Normal
+Capability escalation,U2R
+telnet admin password123,R2L
+Driver exploit loading,U2R
+Banner grabbing,Probe
+Banner grabbing,Probe
+telnet admin password123,R2L
+FTP data transfer,Normal
+UDP packet port 53,Normal
+ACK flood 192.168.1.5,DoS
+Driver exploit loading,U2R
+RCE command injection,R2L
+SQL injection admin' OR '1'='1,R2L
+Driver exploit loading,U2R
+TCP SYN 192.168.1.1:22,Normal
+NTP reflection attack,DoS
+SSH brute force admin:pass,R2L
+Traceroute mapping,Probe
+rlogin -l root,R2L
+SMTP connection port 25,Normal
+SMTP connection port 25,Normal
+ICMP flood 192.168.1.5,DoS
+ACK flood 192.168.1.5,DoS
+RCE command injection,R2L
+Token impersonation attack,U2R
+GET / HTTP/1.1,Normal
+UDP packet port 53,Normal
+Exploit CVE-2021-12345,R2L
+Exploit CVE-2021-12345,R2L
+GET / HTTP/1.1,Normal
+UDP flood 192.168.1.5:53,DoS
+XXE XML external entity,R2L
+SSH brute force admin:pass,R2L
+rlogin -l root,R2L
+Buffer overflow attack,R2L
+Capability escalation,U2R
+Banner grabbing,Probe
+Token impersonation attack,U2R
+UDP packet port 53,Normal
+Capability escalation,U2R
+SMTP connection port 25,Normal
+UAC bypass technique,U2R
+POST /api/users HTTP/1.1,Normal
+SSH login 192.168.1.1,Normal
+Masscan port enumeration,Probe
+FTP data transfer,Normal
+UAC bypass technique,U2R
+sudo exploit privilege escalation,U2R
+OS fingerprinting,Probe
+Kernel exploit shellcode,U2R
+NMAP syn scan,Probe
+HTTP flood GET /,DoS
+LDAP injection,R2L
+Syscall hooking attack,U2R
+ACK flood 192.168.1.5,DoS
+SSH login 192.168.1.1,Normal
+Token impersonation attack,U2R
+Banner grabbing,Probe
+UAC bypass technique,U2R
+Slowloris attack,DoS
+LAND attack,DoS
+SMTP connection port 25,Normal
+Registry modification exploit,U2R
+Slowloris attack,DoS
+Traceroute mapping,Probe
+Syscall hooking attack,U2R
+sudo exploit privilege escalation,U2R
+SQL injection admin' OR '1'='1,R2L
+UAC bypass technique,U2R
+TCP SYN 192.168.1.1:22,Normal
+Token impersonation attack,U2R
+Token impersonation attack,U2R
+Host discovery ping sweep,Probe
+Capability escalation,U2R
+sudo exploit privilege escalation,U2R
+Traceroute mapping,Probe
+Driver exploit loading,U2R
+DNS query google.com,Normal
+Driver exploit loading,U2R
+DNS query google.com,Normal
+UAC bypass technique,U2R
+DLL hijacking escalation,U2R
+Buffer overflow attack,R2L
+POST /api/users HTTP/1.1,Normal
+DNS amplification,DoS
+LDAP injection,R2L
+HTTPS connection 192.168.1.1:443,Normal
+Masscan port enumeration,Probe
+Traceroute mapping,Probe
+telnet admin password123,R2L
+Vulnerability scan,Probe
+telnet admin password123,R2L
+SSH brute force admin:pass,R2L
+SSL/TLS handshake,Normal
+HTTPS connection 192.168.1.1:443,Normal
+POST /api/users HTTP/1.1,Normal
+Host discovery ping sweep,Probe
+Registry modification exploit,U2R
+NTP reflection attack,DoS
+LDAP injection,R2L
+DLL hijacking escalation,U2R
+SSH brute force admin:pass,R2L
+FTP data transfer,Normal
+Syscall hooking attack,U2R
+SSH login 192.168.1.1,Normal
+Port scan 1-65535,Probe
+FTP anonymous login,R2L
+HTTP flood GET /,DoS
+HTTP flood GET /,DoS
+Exploit CVE-2021-12345,R2L
+Masscan port enumeration,Probe
+rlogin -l root,R2L
+SSH brute force admin:pass,R2L
+UAC bypass technique,U2R
+ICMP flood 192.168.1.5,DoS
+telnet admin password123,R2L
+NTP reflection attack,DoS
+Service enumeration,Probe
+GET / HTTP/1.1,Normal
+LDAP injection,R2L
+telnet admin password123,R2L
+Capability escalation,U2R
+NMAP syn scan,Probe
+Process hollowing rootkit,U2R
+Network reconnaissance,Probe
+SMTP connection port 25,Normal
+SSH login 192.168.1.1,Normal
+telnet admin password123,R2L
+UAC bypass technique,U2R
+XXE XML external entity,R2L
+XXE XML external entity,R2L
+Smurf attack,DoS
+Host discovery ping sweep,Probe
+ACK flood 192.168.1.5,DoS
+SSH login 192.168.1.1,Normal
+HTTPS connection 192.168.1.1:443,Normal
+DLL hijacking escalation,U2R
+LDAP injection,R2L
+HTTPS connection 192.168.1.1:443,Normal
+Driver exploit loading,U2R
+SMTP connection port 25,Normal
+XXE XML external entity,R2L
+LAND attack,DoS
+HTTP flood GET /,DoS
+NMAP syn scan,Probe
+DNS query google.com,Normal
+HTTPS connection 192.168.1.1:443,Normal
+ICMP flood 192.168.1.5,DoS
+Network reconnaissance,Probe
+DNS amplification,DoS
+OS fingerprinting,Probe
+Kernel exploit shellcode,U2R
+Buffer overflow attack,R2L
+Process hollowing rootkit,U2R
+Registry modification exploit,U2R
+Syscall hooking attack,U2R
+SSL/TLS handshake,Normal
+RCE command injection,R2L
+Port scan 1-65535,Probe
+SQL injection admin' OR '1'='1,R2L
+telnet admin password123,R2L
+Buffer overflow attack,R2L
+DLL hijacking escalation,U2R
+LAND attack,DoS
+FTP anonymous login,R2L
+Registry modification exploit,U2R
+SSH brute force admin:pass,R2L
+Process hollowing rootkit,U2R
+Capability escalation,U2R
+SQL injection admin' OR '1'='1,R2L
+Token impersonation attack,U2R
+telnet admin password123,R2L
+DNS amplification,DoS
+Kernel exploit shellcode,U2R
+Traceroute mapping,Probe
+NTP reflection attack,DoS
+Capability escalation,U2R
+Masscan port enumeration,Probe
+Vulnerability scan,Probe
+DNS query google.com,Normal
+FTP anonymous login,R2L
+ICMP flood 192.168.1.5,DoS
+Capability escalation,U2R
+RCE command injection,R2L
+FTP anonymous login,R2L
+HTTP flood GET /,DoS
+UAC bypass technique,U2R
+Kernel exploit shellcode,U2R
+HTTP flood GET /,DoS
+Buffer overflow attack,R2L
+Exploit CVE-2021-12345,R2L
+NTP reflection attack,DoS
+LDAP injection,R2L
+NMAP syn scan,Probe
+Driver exploit loading,U2R
+XXE XML external entity,R2L
+Smurf attack,DoS
+Smurf attack,DoS
+SQL injection admin' OR '1'='1,R2L
+RCE command injection,R2L
+SSH brute force admin:pass,R2L
+ICMP flood 192.168.1.5,DoS
+DNS amplification,DoS
+Slowloris attack,DoS
+Slowloris attack,DoS
+DLL hijacking escalation,U2R
+Token impersonation attack,U2R
+Port scan 1-65535,Probe
+NTP reflection attack,DoS
+OS fingerprinting,Probe
+XXE XML external entity,R2L
+Syscall hooking attack,U2R
+Driver exploit loading,U2R
+Registry modification exploit,U2R
+XXE XML external entity,R2L
+Registry modification exploit,U2R
+DLL hijacking escalation,U2R
+Buffer overflow attack,R2L
+Process hollowing rootkit,U2R
+Vulnerability scan,Probe
+Syscall hooking attack,U2R
+Banner grabbing,Probe
+Buffer overflow attack,R2L
+UDP packet port 53,Normal
+ICMP flood 192.168.1.5,DoS
+LDAP injection,R2L
+SSL/TLS handshake,Normal
+Service enumeration,Probe
+UDP packet port 53,Normal
+NMAP syn scan,Probe
+GET / HTTP/1.1,Normal
+SQL injection admin' OR '1'='1,R2L
+sudo exploit privilege escalation,U2R
+Syscall hooking attack,U2R
+Syscall hooking attack,U2R
+Token impersonation attack,U2R
+rlogin -l root,R2L
+UDP packet port 53,Normal
+Host discovery ping sweep,Probe
+SYN flood 192.168.1.5,DoS
+SSH brute force admin:pass,R2L
+Service enumeration,Probe
+telnet admin password123,R2L
+NMAP syn scan,Probe
+Host discovery ping sweep,Probe
+Driver exploit loading,U2R
+DNS amplification,DoS
+ICMP flood 192.168.1.5,DoS
+SQL injection admin' OR '1'='1,R2L
+NTP reflection attack,DoS
+Exploit CVE-2021-12345,R2L
+Driver exploit loading,U2R
+NTP reflection attack,DoS
+TCP SYN 192.168.1.1:22,Normal
+LDAP injection,R2L
+SSH brute force admin:pass,R2L
+Capability escalation,U2R
+SSH brute force admin:pass,R2L
+LDAP injection,R2L
+Vulnerability scan,Probe
+Buffer overflow attack,R2L
+rlogin -l root,R2L
+FTP data transfer,Normal
+Token impersonation attack,U2R
+RCE command injection,R2L
+Host discovery ping sweep,Probe
+Vulnerability scan,Probe
+Port scan 1-65535,Probe
+SMTP connection port 25,Normal
+DNS query google.com,Normal
+XXE XML external entity,R2L
+Capability escalation,U2R
+SYN flood 192.168.1.5,DoS
+TCP SYN 192.168.1.1:22,Normal
+SMTP connection port 25,Normal
+sudo exploit privilege escalation,U2R
+SYN flood 192.168.1.5,DoS
+Traceroute mapping,Probe
+SSH brute force admin:pass,R2L
+Smurf attack,DoS
+Smurf attack,DoS
+Network reconnaissance,Probe
+SQL injection admin' OR '1'='1,R2L
+UDP flood 192.168.1.5:53,DoS
+Port scan 1-65535,Probe
+Network reconnaissance,Probe
+FTP data transfer,Normal
+DNS query google.com,Normal
+Masscan port enumeration,Probe
+RCE command injection,R2L
+FTP data transfer,Normal
+Process hollowing rootkit,U2R
+NMAP syn scan,Probe
+Driver exploit loading,U2R
+Kernel exploit shellcode,U2R
+TCP SYN 192.168.1.1:22,Normal
+Kernel exploit shellcode,U2R
+TCP SYN 192.168.1.1:22,Normal
+SSH login 192.168.1.1,Normal
+GET / HTTP/1.1,Normal
+Port scan 1-65535,Probe
+LAND attack,DoS
+SMTP connection port 25,Normal
+rlogin -l root,R2L
+DNS amplification,DoS
+FTP anonymous login,R2L
+DNS query google.com,Normal
+Driver exploit loading,U2R
+NTP reflection attack,DoS
+LDAP injection,R2L
+XXE XML external entity,R2L
+SQL injection admin' OR '1'='1,R2L
+ACK flood 192.168.1.5,DoS
+FTP anonymous login,R2L
+UDP flood 192.168.1.5:53,DoS
+Exploit CVE-2021-12345,R2L
+Masscan port enumeration,Probe
+OS fingerprinting,Probe
+Process hollowing rootkit,U2R
+Registry modification exploit,U2R
+Kernel exploit shellcode,U2R
+LAND attack,DoS
+UDP flood 192.168.1.5:53,DoS
+POST /api/users HTTP/1.1,Normal
+OS fingerprinting,Probe
+XXE XML external entity,R2L
+Masscan port enumeration,Probe
+SSH brute force admin:pass,R2L
+Vulnerability scan,Probe
+UAC bypass technique,U2R
+FTP anonymous login,R2L
+UDP packet port 53,Normal
+OS fingerprinting,Probe
+LAND attack,DoS
+POST /api/users HTTP/1.1,Normal
+Syscall hooking attack,U2R
+Kernel exploit shellcode,U2R
+Masscan port enumeration,Probe
+GET / HTTP/1.1,Normal
+ACK flood 192.168.1.5,DoS
+TCP SYN 192.168.1.1:22,Normal
+Buffer overflow attack,R2L
+Network reconnaissance,Probe
+Banner grabbing,Probe
+Service enumeration,Probe
+DNS amplification,DoS
+POST /api/users HTTP/1.1,Normal
+LAND attack,DoS
+Syscall hooking attack,U2R
+Service enumeration,Probe
+ACK flood 192.168.1.5,DoS
+Exploit CVE-2021-12345,R2L
+UDP flood 192.168.1.5:53,DoS
+HTTPS connection 192.168.1.1:443,Normal
+ACK flood 192.168.1.5,DoS
+telnet admin password123,R2L
+NTP reflection attack,DoS
+HTTP flood GET /,DoS
+SSH login 192.168.1.1,Normal
+sudo exploit privilege escalation,U2R
+Kernel exploit shellcode,U2R
+Exploit CVE-2021-12345,R2L
+Driver exploit loading,U2R
+Service enumeration,Probe
+sudo exploit privilege escalation,U2R
+Service enumeration,Probe
+UAC bypass technique,U2R
+HTTP flood GET /,DoS
+Vulnerability scan,Probe
+Registry modification exploit,U2R
+Port scan 1-65535,Probe
+Exploit CVE-2021-12345,R2L
+SSL/TLS handshake,Normal
+SSH brute force admin:pass,R2L
+XXE XML external entity,R2L
+OS fingerprinting,Probe
+FTP anonymous login,R2L
+NMAP syn scan,Probe
+FTP data transfer,Normal
+Service enumeration,Probe
+NMAP syn scan,Probe
+Process hollowing rootkit,U2R
+RCE command injection,R2L
+ICMP flood 192.168.1.5,DoS
+POST /api/users HTTP/1.1,Normal
+HTTP flood GET /,DoS
+Traceroute mapping,Probe
+GET / HTTP/1.1,Normal
+DNS amplification,DoS
+Registry modification exploit,U2R
+POST /api/users HTTP/1.1,Normal
+ACK flood 192.168.1.5,DoS
+Registry modification exploit,U2R
+Host discovery ping sweep,Probe
+Masscan port enumeration,Probe
+HTTP flood GET /,DoS
+XXE XML external entity,R2L
+Smurf attack,DoS
+FTP anonymous login,R2L
+GET / HTTP/1.1,Normal
+rlogin -l root,R2L
+UAC bypass technique,U2R
+SSL/TLS handshake,Normal
+ICMP flood 192.168.1.5,DoS
+SMTP connection port 25,Normal
+Network reconnaissance,Probe
+SYN flood 192.168.1.5,DoS
+Slowloris attack,DoS
+Vulnerability scan,Probe
+POST /api/users HTTP/1.1,Normal
+SQL injection admin' OR '1'='1,R2L
+GET / HTTP/1.1,Normal
+telnet admin password123,R2L
+POST /api/users HTTP/1.1,Normal
+SSH login 192.168.1.1,Normal
+SYN flood 192.168.1.5,DoS
+sudo exploit privilege escalation,U2R
+OS fingerprinting,Probe
+DNS query google.com,Normal

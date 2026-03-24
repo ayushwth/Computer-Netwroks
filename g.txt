@@ -1,0 +1,5 @@
+GET /search?q=hello&sca_esv=9151e0e90600ee3c&sxsrf=ANbL-n7pYckqYKlVG9uwDm3Mtjwch2vPTg%3A1774341922351&source=hp&ei=Ik_CacCIE8SEvr0PiZyeQQ&iflsig=
+Host: www.google.com
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+Cookie: SID=g.a0007AivrAdkTzzbxy4lHI6wGWUcpwr3n6V9nWeK2PZ-fPFtIKQuQ4XWWJlzz7mzFzSRIdLymAACgYKAR4SARQSFQHGX2Mi9tNfg1Kzt_AAAdr30d5QchoVAUF8yKrwaPIBvWD9uG0JGFFRkFT80076; 
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
